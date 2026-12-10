@@ -1,0 +1,1 @@
+<svg class="mk" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#F57C00"/><path transform="translate(10 35.5) scale(.36)" d="M26 0H81L121 33L128 28V0H223V80H165V46L116 80H73V46L23 80H0Z" fill="#0D0D0F" stroke="#0D0D0F" stroke-width="4" stroke-linejoin="round"/></svg>

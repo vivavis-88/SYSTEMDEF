@@ -1,0 +1,12 @@
+/config/app.php
+/config/database.php
+/config/mail.php
+/storage/mail_log.txt
+/storage/typing/
+/storage/chat_uploads/
+/storage/map_cache/*
+!/storage/map_cache/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
